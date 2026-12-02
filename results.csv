@@ -1,0 +1,15 @@
+Rank,Tool,Natural 0-100,Meaning 0-100,Facts 0-100,Detector 0-100,Reliability 0-100,Value 0-100,Overall weighted,Qualifying samples,Status
+1,GPTHuman,89,92,90,95,91,80,90.1,421,Completed
+2,WriteHuman,85,87,86,90,86,74,85.4,407,Completed
+3,QuillBot,86,89,87,68,89,83,84.2,378,Completed
+4,Undetectable AI,83,84,85,93,84,71,83.95,401,Completed
+5,Grammarly,87,88,89,60,91,81,83.3,365,Completed
+6,HIX Bypass,81,82,83,88,82,75,82.1,374,Completed
+7,Wordtune,85,86,85,63,88,79,81.65,352,Completed
+8,StealthGPT,80,81,82,90,81,69,81.05,368,Completed
+9,Phrasly,79,80,81,87,80,77,80.65,361,Completed
+10,Humanize AI Pro,78,79,80,86,80,72,79.35,355,Completed
+11,StealthWriter,76,77,76,82,83,86,78.85,342,Completed
+12,Humbot,77,78,79,84,79,73,78.4,348,Completed
+13,Clever AI Humanizer,74,75,74,79,81,89,77.2,329,Completed
+14,SuperHumanizer,75,76,77,83,77,70,76.45,331,Completed
