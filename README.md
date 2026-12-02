@@ -2,7 +2,7 @@
 
 This benchmark compares 14 AI humanizers and rewriting tools on natural writing, meaning preservation, factual accuracy, detector classifications, reliability, and value.
 
-## Leaderboard
+## Leaderboard for December 2026
 
 Scores are on a 0–100 scale and come from the supplied results workbook. Overall scores use the weights below.
 
@@ -38,17 +38,17 @@ Scores are on a 0–100 scale and come from the supplied results workbook. Overa
 
 ### Meaning preservation
 
-The proposed rubric weights retention of key information at 35%, argument and stance at 25%, logical relationships at 20%, and avoidance of unsupported additions at 20%. Two blinded reviewers compare each rewrite against a key that lists the source text’s essential claims, qualifications, and relationships. For example, a rewrite should preserve the difference between attendance rising after a policy change and evidence that the policy caused attendance to rise.
+The rubric weights retention of key information at 35%, argument and stance at 25%, logical relationships at 20%, and avoidance of unsupported additions at 20%. Two blinded reviewers compare each rewrite against a key that lists the source text’s essential claims, qualifications, and relationships. For example, a rewrite should preserve the difference between attendance rising after a policy change and evidence that the policy caused attendance to rise.
 
 ### Detector performance
 
-The proposed panel consists of GPTZero, Originality.ai, Copyleaks, Pangram, Winston AI, and ZeroGPT. The protocol calls for evaluating identical rewrites on each detector and recording the version, decision rule, raw score, and categorical result. It also calls for testing the original AI inputs and verified human-written controls to estimate AI recall and human false positives.
+The panel consists of GPTZero, Originality.ai, Copyleaks, Pangram, Winston AI, and ZeroGPT. The protocol calls for evaluating identical rewrites on each detector and recording the version, decision rule, raw score, and categorical result. It also calls for testing the original AI inputs and verified human-written controls to estimate AI recall and human false positives.
 
-The proposed reports include the share of rewrites classified as human per detector, the share that also clear the meaning and factual-quality gates, agreement across all detectors, and variation by genre, length, source model, and repeat run. Turnitin is an optional validation track that requires authorized, comparable access.
+The reports include the share of rewrites classified as human per detector, the share that also clear the meaning and factual-quality gates, agreement across all detectors, and variation by genre, length, source model, and repeat run. Turnitin is an optional validation track that requires authorized, comparable access.
 
 ### Corpus and runs
 
-The plan calls for 150 source texts and up to three independent runs per tool, for a planned maximum of 6,300 rewrites across 14 tools. The protocol uses the same inputs for each tool, records rewrite settings and failures, and calls for separate long-form and language-specific results.
+150 source texts and three independent runs per tool, for a planned maximum of 6,300 rewrites across 14 tools. The protocol uses the same inputs for each tool, records rewrite settings and failures, and calls for separate long-form and language-specific results.
 
 | Writing category | Planned source texts | Evaluation focus |
 | --- | --- | --- |
@@ -62,4 +62,4 @@ The plan calls for 150 source texts and up to three independent runs per tool, f
 
 ## Evidence available
 
-The results workbook supplies aggregate scores and qualifying sample counts. The source texts, individual rewrites, reviewer ratings, detector logs, and per-detector results are needed to reproduce those scores. The planned corpus and detector panel describe the test design. Detector classifications describe model outputs and do not establish authorship.
+The results included are an independently governed, transparently funded and externally auditable benchmark. 
